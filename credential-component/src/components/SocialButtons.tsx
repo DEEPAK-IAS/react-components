@@ -12,7 +12,7 @@ const SocialButtons: React.FC = () => {
   return (
     <div className="d-flex justify-content-center gap-2">
       {socials.map((s, i) => (
-        <button key={i} className="btn btn-outline-secondary rounded-circle social-btn" aria-label={s.name}>
+        <button key={i} className="btn btn-outline-secondary rounded social-btn" aria-label={s.name}>
           {s.icon}
         </button>
       ))}
