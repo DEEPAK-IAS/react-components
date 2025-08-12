@@ -4,7 +4,6 @@
   overflow: hidden;
 }
 
-/* Desktop View - Side by Side */
 @media (min-width: 768px) {
   .auth-container {
     max-width: 75% !important;
@@ -27,7 +26,6 @@
   }
 }
 
-/* Mobile View - Stacked Panels */
 @media (max-width: 767px) {
 
   .auth-container {
@@ -37,7 +35,6 @@
     --bs-border-radius-xxl: 0;
   }
 
-  /* Overlay panels as banners */
   .overlay-panel {
     width: 100%;
     height: 35%;
@@ -62,7 +59,6 @@
     top: 65%;
   }
 
-  /* Base form-wrapper styles */
   .form-wrapper {
     position: absolute;
     left: 0;
@@ -75,25 +71,22 @@
     z-index: -10;
   }
 
-  /* Active login form */
   .form-wrapper.active-form:not(.register-form) {
     top: 40%;
     opacity: 1;
     pointer-events: auto;
   }
 
-  /* Active register form */
   .form-wrapper.active-form.register-form {
     top: 10%;
     opacity: 1;
-    transition: top 0.4s ease, opacity 0.4s ease;
+    transition: top 0.4s ease, opacity 0.1s ease;
     pointer-events: auto;
   }
 
-  /* Inactive forms stay hidden but transitionable */
   .form-wrapper.inactive-form {
     opacity: 0;
-    transition: opacity 0.4s ease;
+    transition: opacity 0.1s ease;
     pointer-events: none;
   }
 }
@@ -122,13 +115,11 @@
   text-align: center;
 }
 
-/* Ignore clicks when inactive */
 .overlay-panel.left:not(.active),
 .overlay-panel.right:not(.active) {
   pointer-events: none;
 }
 
-/* Forms center alignment */
 .form-wrapper {
   display: flex;
   justify-content: center;
@@ -136,7 +127,6 @@
   transition: flex 0.5s ease;
 }
 
-/* Desktop - equal width forms */
 @media (min-width: 768px) {
   .form-wrapper {
     flex: 1;
