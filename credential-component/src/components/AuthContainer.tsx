@@ -12,12 +12,12 @@ const AuthContainer = () => {
       <div className="container shadow shadow-lg rounded-5 p-0 bg-white text-dark d-flex flex-column flex-md-row auth-container z-1 position-relative">
         
         {/* Login Form */}
-        <div className={`form-wrapper ${!isRight ? "active-form" : "inactive-form"}`}>
+        <div className={`form-wrapper login-form ${!isRight ? "active-form" : "inactive-form"}`}>
           <LoginForm />
         </div>
 
         {/* Register Form */}
-        <div className={`form-wrapper ${isRight ? "active-form" : "inactive-form"}`}>
+        <div className={`form-wrapper register-form ${isRight ? "active-form" : "inactive-form"}`}>
           <RegisterForm />
         </div>
 
